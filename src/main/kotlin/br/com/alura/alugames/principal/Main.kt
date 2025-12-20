@@ -3,6 +3,7 @@ package org.example.br.com.alura.alugames.principal
 import org.example.br.com.alura.alugames.modelo.Gamer
 import org.example.br.com.alura.alugames.modelo.Jogo
 import org.example.br.com.alura.alugames.servicos.ConsumoApi
+import transformarEmIdade
 import java.util.*
 
 fun main() {
@@ -10,6 +11,7 @@ fun main() {
     var gamer = Gamer.criarGamer(leitura)
     println("Cadastro concluído com sucesso. Dados do gamer:")
     println(gamer)
+    println("Idade do gamer: " + gamer.dataNascimento?.transformarEmIdade())
     do {
         println("Digite um cõdigo de jogo para buscar: ")
         val busca = leitura.nextLine()

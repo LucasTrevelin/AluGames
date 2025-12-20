@@ -7,6 +7,8 @@ data class Jogo(val titulo: String, val capa: String) {
         return "Meu jogo: \n" +
             "Título: $titulo \n" +
                 "Capa: $capa \n" +
+
+
                 "Descricao: $descricao \n)"
     }
 
